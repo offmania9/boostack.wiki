@@ -19,7 +19,7 @@ To obtain it, use the following shell command, which necessitates Git:
 Import as vendor: composer require offmania9/boostack
 
 ## After you get it
-Please refer to the the [Documentation](http://getboostack.com/download.html) for additional guidance on configuring as 
+Please refer to the the [Documentation](https://www.getboostack.com/download) for additional guidance on configuring as 
 * a standalone setup with PHP-Apache-MySQL 
 * or within Docker containers.
 
