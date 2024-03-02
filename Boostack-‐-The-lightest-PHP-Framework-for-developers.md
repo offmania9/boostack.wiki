@@ -1,5 +1,4 @@
-# Boostack - The lightest PHP Framework for developers
-Improve your development and build a modern website in minutes
+**Improve your development and build a modern website in minutes**
 
 ## How to get Boostack
 Boostack is available open-source under the MIT license.
