@@ -26,4 +26,5 @@ Please refer to the the [Documentation](http://getboostack.com/download.html) fo
 
 ## Docker Installation
 Launch Docker compose in project root
+
 `docker-compose up -d --build`
