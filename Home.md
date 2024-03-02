@@ -7,6 +7,7 @@ Boostack is available open-source under the MIT license.
 ## Download it!
 
 **Option 1: Get the latest version via GIT Clone**
+
 The most recent and advanced version of Boostack can be found in our Git repository (https://github.com/offmania9/boostack).
 To obtain it, use the following shell command, which necessitates Git:
 
